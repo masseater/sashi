@@ -3,7 +3,7 @@ import type { Kind, Reference } from "@masseater.dev/sashi";
 import { Array as Arr, Option, pipe } from "effect";
 import escapeHtml from "escape-html";
 
-import { BASE_PATH, REFERENCES_FILE, SITE_DESCRIPTION, SITE_NAME } from "#/shared/config/index.ts";
+import { BASE_PATH, REFERENCES_FILE, SITE_DESCRIPTION, SITE_NAME } from "#/config/index.ts";
 
 export type Section = Readonly<{
   path: string;
