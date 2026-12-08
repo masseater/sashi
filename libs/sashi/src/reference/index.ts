@@ -7,5 +7,5 @@ export {
   referenceContent,
   referencePath,
   referencesOf,
-} from "#/entities/reference/index.ts";
-export type { Kind, Reference } from "#/entities/reference/index.ts";
+} from "./reference.ts";
+export type { Kind, Reference } from "./reference.ts";
