@@ -5,7 +5,7 @@
   "description": "The shape of a reference on Sashi, the owner's shelf of references for what they want, shared by the site that shows them and the MCP that writes them.",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/masseater/masseater.dev.git",
+    "url": "git+https://github.com/masseater/sashi.git",
     "directory": "libs/sashi"
   },
   "type": "module",
@@ -20,7 +20,6 @@
   },
   "devDependencies": {
     "@effect/vitest": "catalog:",
-    "@r_masseater/workers-otel": "catalog:",
     "vite-plus": "catalog:stack"
   },
   "peerDependencies": {
