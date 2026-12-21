@@ -1,4 +1,4 @@
-# @masseater.dev/sashi
+# @r_masseater/sashi
 
 This workspace holds the shape of a reference on Sashi, the owner's shelf of references for what they want.
 

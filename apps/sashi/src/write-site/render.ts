@@ -1,5 +1,5 @@
-import { kindLabels } from "@masseater.dev/sashi";
-import type { Kind, Reference } from "@masseater.dev/sashi";
+import { kindLabels } from "@r_masseater/sashi";
+import type { Kind, Reference } from "@r_masseater/sashi";
 import { Array as Arr, Option, pipe } from "effect";
 import escapeHtml from "escape-html";
 

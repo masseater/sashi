@@ -1,28 +1,56 @@
 {
-  "name": "@masseater.dev/sashi",
-  "version": "0.0.0",
-  "private": true,
+  "name": "@r_masseater/sashi",
+  "version": "0.1.0",
   "description": "The shape of a reference on Sashi, the owner's shelf of references for what they want, shared by the site that shows them and the MCP that writes them.",
+  "keywords": [
+    "effect",
+    "references",
+    "sashi",
+    "schema",
+    "tanstack-intent"
+  ],
+  "homepage": "https://github.com/masseater/sashi/tree/main/libs/sashi#readme",
+  "bugs": {
+    "url": "https://github.com/masseater/sashi/issues"
+  },
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/masseater/sashi.git",
     "directory": "libs/sashi"
   },
+  "files": [
+    "LICENSE",
+    "dist",
+    "skills"
+  ],
   "type": "module",
+  "sideEffects": false,
   "imports": {
     "#/*": "./src/*"
   },
   "exports": {
     ".": "./src/index.ts"
   },
-  "dependencies": {
-    "effect": "catalog:stack"
+  "publishConfig": {
+    "exports": {
+      ".": "./dist/index.mjs"
+    },
+    "access": "public",
+    "provenance": true
   },
+  "dependencies": {},
   "devDependencies": {
     "@effect/vitest": "catalog:",
+    "effect": "catalog:stack",
+    "publint": "catalog:",
+    "typescript": "catalog:stack",
     "vite-plus": "catalog:stack"
   },
   "peerDependencies": {
-    "effect": "^4.0.0"
+    "effect": "^4.2.1"
+  },
+  "engines": {
+    "node": ">=26.13.1"
   }
 }

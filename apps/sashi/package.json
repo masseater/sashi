@@ -11,14 +11,15 @@
     "#/*": "./src/*"
   },
   "dependencies": {
-    "@masseater.dev/sashi": "workspace:*",
     "@r_masseater/node-repo": "catalog:",
+    "@r_masseater/sashi": "workspace:*",
     "@r_masseater/workers-otel": "catalog:",
     "effect": "catalog:stack",
     "escape-html": "catalog:"
   },
   "devDependencies": {
     "@alchemy.run/cloudflare": "catalog:stack",
+    "@opentelemetry/api": "catalog:",
     "@r_masseater/cloudflare-site": "catalog:",
     "@types/escape-html": "catalog:",
     "@types/node": "catalog:",

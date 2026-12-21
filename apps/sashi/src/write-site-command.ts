@@ -1,6 +1,6 @@
-import { ReferenceSchema, referencesOf } from "@masseater.dev/sashi";
-import type { Reference } from "@masseater.dev/sashi";
 import { runMain } from "@r_masseater/node-repo/node-main";
+import { ReferenceSchema, referencesOf } from "@r_masseater/sashi";
+import type { Reference } from "@r_masseater/sashi";
 import type { PlatformError } from "effect";
 import {
   Array as Arr,

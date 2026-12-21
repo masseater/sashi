@@ -1,5 +1,5 @@
-import { KINDS, kindLabels } from "@masseater.dev/sashi";
-import type { Reference } from "@masseater.dev/sashi";
+import { KINDS, kindLabels } from "@r_masseater/sashi";
+import type { Reference } from "@r_masseater/sashi";
 import { Array as Arr, Option, pipe } from "effect";
 
 import { pageHtml } from "./render.ts";
