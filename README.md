@@ -18,7 +18,7 @@ The pages are written to `dist/`: one page with every reference and one page for
 
 ## Adding a reference
 
-A reference is one JSON file in `content/`, named after its `slug`. The fields and their limits are in the README of the site under [apps](apps).
+In the same directory, a reference is one JSON file in `content/`, named after its `slug`. The fields and their limits are in the README of the site under [apps](apps).
 
 ```sh
 cat > content/example-domain.json <<'EOF'
