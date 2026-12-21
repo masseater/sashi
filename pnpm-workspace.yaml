@@ -23,7 +23,6 @@ catalog:
   "@types/node": 26.6.12
   escape-html: 1.0.3
   oxlint-tsgolint: 7.1.2000
-  publint: 0.3.25
   vite: npm:@voidzero-dev/vite-plus-core@8.4.4001
 catalogs:
   stack:
@@ -51,8 +50,6 @@ permissions:
   "@r_masseater/msch":
     skills: true
   "@r_masseater/node-repo":
-    skills: true
-  "@r_masseater/sashi":
     skills: true
   "@r_masseater/vite-plus-adopt":
     skills: true

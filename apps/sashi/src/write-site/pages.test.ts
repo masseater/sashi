@@ -1,4 +1,4 @@
-import type { Reference } from "@r_masseater/sashi";
+import type { Reference } from "@masseater.dev/sashi";
 import { Array as Arr, Option, pipe } from "effect";
 import { describe, expect, test } from "vite-plus/test";
 
