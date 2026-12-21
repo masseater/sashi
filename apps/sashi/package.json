@@ -19,8 +19,10 @@
   },
   "devDependencies": {
     "@alchemy.run/cloudflare": "catalog:stack",
+    "@effect/platform-node": "catalog:",
     "@opentelemetry/api": "catalog:",
     "@r_masseater/cloudflare-site": "catalog:",
+    "@r_masseater/plover": "catalog:",
     "@types/escape-html": "catalog:",
     "@types/node": "catalog:",
     "alchemy": "catalog:stack",
