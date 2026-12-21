@@ -2,7 +2,7 @@
   "name": "sashi-repository",
   "version": "0.0.1",
   "private": true,
-  "description": "Sashi, a public shelf of the references that stand in for what its owner wants, as a static site, with the shape of a reference that the site and its editors share.",
+  "description": "Sashi, a public shelf of the references that stand in for what its owner wants, as a static site.",
   "author": {
     "name": "masseater",
     "url": "https://github.com/masseater"
@@ -26,7 +26,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.30.0",
+      "version": "12.30.1",
       "onFail": "download"
     }
   },

@@ -4,7 +4,7 @@ Follow `mstyle`, a skill in the `mstyle` plugin of [masseater/agent-plugins](git
 
 Each workspace has its own AGENTS.md describing it and the rules that apply only there. Read it before changing that workspace.
 
-This repository holds Sashi, a public shelf of the references that stand in for what its owner wants, as a static site, and the shape of a reference that the site and the tools that edit it share.
+This repository holds Sashi, a public shelf of the references that stand in for what its owner wants, as a static site.
 
 ## Tech stack
 
