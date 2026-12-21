@@ -1,4 +1,4 @@
-import { Array as Arr, DateTime, Effect, Option, Order, Record as Rec, Schema, pipe } from "effect";
+import { Array as Arr, DateTime, Effect, Option, Order, Record as Rec, Schema } from "effect";
 
 /** @hime5 sashi.reference.max-title */
 const MAX_TITLE = 80;
@@ -24,7 +24,7 @@ const isIsoDate = (value: string): boolean =>
 /** @hime5 sashi.reference.kinds */
 export const KINDS = ["site", "ui", "video", "music", "image", "concept"] as const;
 
-export const KindSchema = Schema.Literals(KINDS);
+const KindSchema = Schema.Literals(KINDS);
 
 export type Kind = typeof KindSchema.Type;
 
@@ -74,22 +74,15 @@ const Note = Schema.NonEmptyString.check(Schema.isMaxLength(MAX_NOTE)).annotate(
   description: "Why the owner points at it, in the owner's own words",
 });
 
-/** @hime5 sashi.reference.fields-schema */
-export const ReferenceFields = Schema.Struct({
+/** @hime5 sashi.reference.schema */
+export const ReferenceSchema = Schema.Struct({
+  slug: Slug,
   title: Title,
   kind: KindSchema,
   url: Schema.optionalKey(Url),
   image: Schema.optionalKey(Image),
   at: Schema.optionalKey(At),
   note: Note,
-});
-
-/** @hime5 sashi.reference.input-schema */
-export const ReferenceInput = Schema.Struct({ slug: Slug, ...ReferenceFields.fields });
-
-/** @hime5 sashi.reference.schema */
-export const ReferenceSchema = Schema.Struct({
-  ...ReferenceInput.fields,
   date: Schema.String.check(
     Schema.makeFilter(isIsoDate, { identifier: "IsoDate", description: "a YYYY-MM-DD date" }),
   ),
@@ -99,8 +92,6 @@ export type Reference = typeof ReferenceSchema.Type;
 
 const decodeReference = (content: unknown): Effect.Effect<Reference, Schema.SchemaError> =>
   Schema.decodeUnknownEffect(ReferenceSchema)(content);
-
-const encodeString = Schema.encodeEffect(Schema.fromJsonString(Schema.String));
 
 const newestFirst = Order.combine(
   Order.mapInput(Order.flip(Order.String), ({ date }: Reference) => date),
@@ -113,43 +104,3 @@ export const referencesOf = (
   Effect.forEach(Rec.values(files), decodeReference, { concurrency: 1 }).pipe(
     Effect.map((found) => Arr.sort(found, newestFirst)),
   );
-
-export const referencePath = (slug: string): string => `apps/sashi/content/${slug}.json`;
-
-const fieldsOf = ({
-  date,
-  input,
-}: Readonly<{ date: string; input: typeof ReferenceInput.Type }>): readonly (readonly [
-  string,
-  string,
-])[] =>
-  pipe(
-    [
-      ["slug", input.slug],
-      ["title", input.title],
-      ["kind", input.kind],
-      ["url", input.url],
-      ["image", input.image],
-      ["at", input.at],
-      ["note", input.note],
-      ["date", date],
-    ] as const,
-    Arr.flatMap(([key, value]) =>
-      Option.fromNullishOr(value).pipe(
-        Option.map((found) => [key, found] as const),
-        Option.toArray,
-      ),
-    ),
-  );
-
-const lineOf = ([key, value]: readonly [string, string]): Effect.Effect<string> =>
-  Effect.zipWith(encodeString(key), encodeString(value), (name, text) => `  ${name}: ${text}`).pipe(
-    Effect.orDie,
-  );
-
-export const referenceContent = Effect.fn(function* referenceContent(
-  fields: Readonly<{ date: string; input: typeof ReferenceInput.Type }>,
-) {
-  const lines = yield* Effect.forEach(fieldsOf(fields), lineOf, { concurrency: 1 });
-  return `{\n${Arr.join(lines, ",\n")}\n}\n`;
-});

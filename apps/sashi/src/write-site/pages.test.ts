@@ -1,6 +1,7 @@
-import type { Reference } from "@masseater.dev/sashi";
 import { Array as Arr, Option, pipe } from "effect";
 import { describe, expect, test } from "vite-plus/test";
+
+import type { Reference } from "#/reference/index.ts";
 
 import { pagesOf } from "./pages.ts";
 

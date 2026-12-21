@@ -1,6 +1,7 @@
-import { KINDS, kindLabels } from "@masseater.dev/sashi";
-import type { Reference } from "@masseater.dev/sashi";
 import { Array as Arr, Option, pipe } from "effect";
+
+import { KINDS, kindLabels } from "#/reference/index.ts";
+import type { Reference } from "#/reference/index.ts";
 
 import { pageHtml } from "./render.ts";
 import type { Section } from "./render.ts";
