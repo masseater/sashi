@@ -31,8 +31,8 @@ catalogs:
     effect: 4.2.1
     fallow: 3.58.0
     fallow-type-aware: 3.58.0
-    tsrs: 7.1.0-rc.5
-    typescript: 7.1.0-beta
+    tsrs: 7.1.0
+    typescript: 7.1.2
     vite-plus: 1.11.1
 overrides:
   vite@*: "catalog:" # exit: unused
@@ -49,6 +49,8 @@ permissions:
   "@r_masseater/msch":
     skills: true
   "@r_masseater/node-repo":
+    skills: true
+  "@r_masseater/plover":
     skills: true
   "@r_masseater/vite-plus-adopt":
     skills: true
