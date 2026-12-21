@@ -1,5 +1,3 @@
-import { ReferenceSchema, referencesOf } from "@masseater.dev/sashi";
-import type { Reference } from "@masseater.dev/sashi";
 import { runMain } from "@r_masseater/node-repo/node-main";
 import type { PlatformError } from "effect";
 import {
@@ -15,6 +13,8 @@ import {
 } from "effect";
 
 import { CONTENT_DIR, OUTDIR, REFERENCES_FILE, SITE_DIR } from "#/config/index.ts";
+import { ReferenceSchema, referencesOf } from "#/reference/index.ts";
+import type { Reference } from "#/reference/index.ts";
 import { pageHeaders, pagesOf } from "#/write-site/index.ts";
 import type { Page } from "#/write-site/index.ts";
 

@@ -1,9 +1,9 @@
-import { kindLabels } from "@masseater.dev/sashi";
-import type { Kind, Reference } from "@masseater.dev/sashi";
 import { Array as Arr, Option, pipe } from "effect";
 import escapeHtml from "escape-html";
 
 import { BASE_PATH, REFERENCES_FILE, SITE_DESCRIPTION, SITE_NAME } from "#/config/index.ts";
+import { kindLabels } from "#/reference/index.ts";
+import type { Kind, Reference } from "#/reference/index.ts";
 
 /** @hime5 sashi.render.section */
 export type Section = Readonly<{
