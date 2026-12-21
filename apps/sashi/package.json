@@ -11,8 +11,8 @@
     "#/*": "./src/*"
   },
   "dependencies": {
+    "@masseater.dev/sashi": "workspace:*",
     "@r_masseater/node-repo": "catalog:",
-    "@r_masseater/sashi": "workspace:*",
     "@r_masseater/workers-otel": "catalog:",
     "effect": "catalog:stack",
     "escape-html": "catalog:"
