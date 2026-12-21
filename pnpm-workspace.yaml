@@ -11,11 +11,13 @@ fetchRetryMaxtimeout: 120000
 catalogMode: prefer
 
 catalog:
+  "@effect/platform-node": 4.2.1
   "@effect/vitest": 4.2.1
   "@opentelemetry/api": 1.10.0
   "@r_masseater/cloudflare-site": 0.1.2
   "@r_masseater/msch": 0.195.3
   "@r_masseater/node-repo": 0.17.1
+  "@r_masseater/plover": 0.1.0
   "@r_masseater/workers-otel": 0.18.0
   "@types/escape-html": 1.0.4
   "@types/node": 26.6.12
