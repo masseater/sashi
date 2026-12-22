@@ -2,7 +2,7 @@
 
 ![Sashi logo](.github/logo.svg)
 
-Sashi is a public shelf on [masseater.dev](https://masseater.dev) where its owner keeps links to works and a few words of their own about each, to point at when what they want to make is hard to put into words. This repository builds the shelf into static pages.
+Sashi is a public shelf on [masseater.dev](https://masseater.dev/sashi/) where its owner keeps links to works and a few words of their own about each, to point at when what they want to make is hard to put into words. This repository builds the shelf into static pages.
 
 ## Usage
 

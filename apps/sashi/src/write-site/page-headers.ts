@@ -1,7 +1,4 @@
-import {
-  SECURITY_HEADERS_CREDENTIALLESS,
-  contentSecurityPolicy,
-} from "@r_masseater/workers-otel/security-headers";
+import { contentSecurityPolicy, securityHeaders } from "@r_masseater/workers-otel/security-headers";
 import { headerLines } from "@r_masseater/workers-otel/security-headers/static";
 import { Array as Arr, pipe } from "effect";
 
@@ -14,7 +11,7 @@ const policy = contentSecurityPolicy({ script: [], style: [], image: ["https:"] 
 export const pageHeaders = pipe(
   [
     `${BASE_PATH}/*`,
-    ...headerLines(SECURITY_HEADERS_CREDENTIALLESS),
+    ...headerLines(securityHeaders({ credentialless: true })),
     `  Content-Security-Policy: ${policy}`,
     "",
   ],
