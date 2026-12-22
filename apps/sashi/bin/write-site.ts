@@ -1,8 +1,6 @@
 #!/usr/bin/env node
-import { enableCompileCache } from "node:module";
+import { start } from "@r_masseater/node-repo/command";
 
-enableCompileCache();
+import manifest from "#package.json" with { type: "json" };
 
-const { runWriteSite } = await import("#/write-site-command.ts");
-
-runWriteSite();
+start(manifest, import("#/write-site-command.ts"));

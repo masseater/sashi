@@ -13,11 +13,11 @@ catalog:
   "@effect/platform-node": 4.2.1
   "@effect/vitest": 4.2.1
   "@opentelemetry/api": 1.10.0
-  "@r_masseater/cloudflare-site": 0.1.2
-  "@r_masseater/msch": 0.195.3
-  "@r_masseater/node-repo": 0.17.1
-  "@r_masseater/plover": 0.1.0
-  "@r_masseater/workers-otel": 0.18.0
+  "@r_masseater/cloudflare-site": 0.3.3
+  "@r_masseater/msch": 0.199.1
+  "@r_masseater/node-repo": 0.20.0
+  "@r_masseater/plover": 0.5.3
+  "@r_masseater/workers-otel": 0.20.0
   "@types/escape-html": 1.0.4
   "@types/node": 26.6.12
   escape-html: 1.0.3
@@ -39,7 +39,6 @@ overrides:
   glob@>=9.0.0 <=14.0.5: ^14.0.6 # exit: unused
   "capnp-es>typescript": "-" # exit: npm:capnp-es drops typescript || npm:capnp-es allows typescript@>=7
 allowBuilds:
-  "@r_masseater/vite-plus-adopt": true
   workerd: true
 permissions:
   "@r_masseater/cloudflare-site":
@@ -49,8 +48,6 @@ permissions:
   "@r_masseater/node-repo":
     skills: true
   "@r_masseater/plover":
-    skills: true
-  "@r_masseater/vite-plus-adopt":
     skills: true
   "@r_masseater/workers-otel":
     skills: true

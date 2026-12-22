@@ -1,4 +1,3 @@
-import { runMain } from "@r_masseater/node-repo/node-main";
 import type { PlatformError } from "effect";
 import {
   Array as Arr,
@@ -11,6 +10,7 @@ import {
   String as Str,
   pipe,
 } from "effect";
+import { Command } from "effect/cli";
 
 import { CONTENT_DIR, OUTDIR, REFERENCES_FILE, SITE_DIR } from "#/config/index.ts";
 import { ReferenceSchema, referencesOf } from "#/reference/index.ts";
@@ -87,6 +87,8 @@ const program = Effect.gen(function* writeSite() {
   yield* fileSystem.writeFileString(path.join(OUTDIR, SITE_DIR, REFERENCES_FILE), body);
 }).pipe(Effect.orDie);
 
-export const runWriteSite = (): void => {
-  program.pipe(Effect.scoped, runMain("sashi-write-site"));
-};
+/**
+ * @hime5 sashi.write-site-command.command
+ * @internal
+ */
+export const command = Command.make("sashi-write-site", {}, () => program.pipe(Effect.scoped));
