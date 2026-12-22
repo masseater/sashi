@@ -40,9 +40,7 @@ overrides:
   "capnp-es>typescript": "-" # exit: npm:capnp-es drops typescript || npm:capnp-es allows typescript@>=7
 allowBuilds:
   "@r_masseater/vite-plus-adopt": true
-  esbuild: true
   workerd: true
-  protobufjs: false
 permissions:
   "@r_masseater/cloudflare-site":
     skills: true
