@@ -10,8 +10,8 @@ fetchRetryMaxtimeout: 120000
 catalogMode: prefer
 
 catalog:
-  "@effect/platform-node": 4.2.1
-  "@effect/vitest": 4.2.1
+  "@effect/platform-node": 4.2.2
+  "@effect/vitest": 4.2.2
   "@opentelemetry/api": 1.10.0
   "@r_masseater/cloudflare-site": 0.3.4
   "@r_masseater/msch": 0.201.1
@@ -28,7 +28,7 @@ catalogs:
     "@alchemy.run/cloudflare": 2.0.0-beta.88
     "@effect/tsgo": 0.79.0
     alchemy: 2.0.0-beta.88
-    effect: 4.2.1
+    effect: 4.2.2
     fallow: 3.59.1
     fallow-type-aware: 3.59.1
     tsrs: 7.1.0
@@ -60,7 +60,7 @@ audit:
 patchedDependencies:
   "alchemy@2.0.0-beta.88": patches/alchemy@2.0.0-beta.88.patch # exit: npm:alchemy@>2.0.0-beta.88
   "@alchemy.run/cloudflare@2.0.0-beta.88": patches/@alchemy.run__cloudflare@2.0.0-beta.88.patch # exit: npm:@alchemy.run/cloudflare@>2.0.0-beta.88
-  "effect@4.2.1": patches/effect@4.2.1.patch # exit: npm:effect@>4.2.1
+  "effect@^4.2.2": patches/effect.patch # exit: npm:effect@>=4.3.0
 minimumReleaseAgeExcludePrune: true
 minimumReleaseAgeExclude:
   - "@r_masseater/*"
