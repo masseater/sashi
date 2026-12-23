@@ -13,11 +13,11 @@ catalog:
   "@effect/platform-node": 4.2.1
   "@effect/vitest": 4.2.1
   "@opentelemetry/api": 1.10.0
-  "@r_masseater/cloudflare-site": 0.3.3
-  "@r_masseater/msch": 0.199.1
+  "@r_masseater/cloudflare-site": 0.3.4
+  "@r_masseater/msch": 0.200.0
   "@r_masseater/node-repo": 0.20.0
-  "@r_masseater/plover": 0.5.3
-  "@r_masseater/workers-otel": 0.20.0
+  "@r_masseater/plover": 0.5.4
+  "@r_masseater/workers-otel": 0.20.1
   "@types/escape-html": 1.0.4
   "@types/node": 26.6.12
   escape-html: 1.0.3
