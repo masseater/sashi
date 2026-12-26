@@ -14,8 +14,8 @@ catalog:
   "@effect/vitest": 4.2.2
   "@opentelemetry/api": 1.10.0
   "@r_masseater/cloudflare-site": 0.4.2
-  "@r_masseater/msch": 0.203.0
-  "@r_masseater/node-repo": 0.20.1
+  "@r_masseater/msch": 0.205.3
+  "@r_masseater/node-repo": 0.20.4
   "@r_masseater/plover": 0.6.2
   "@r_masseater/workers-otel": 0.20.3
   "@types/escape-html": 1.0.4
