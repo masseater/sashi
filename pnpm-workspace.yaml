@@ -35,8 +35,8 @@ catalogs:
     vite-plus: 1.12.0
 overrides:
   vite@*: "catalog:" # exit: unused
-  glob@>=9.0.0 <=14.0.5: ^14.0.6 # exit: unused
   "capnp-es>typescript": "-" # exit: npm:capnp-es drops typescript || npm:capnp-es allows typescript@>=7
+  glob@>=9.2.0 <15.0.14: ^15.0.14 # exit: unused
 allowBuilds:
   workerd: true
 permissions:
