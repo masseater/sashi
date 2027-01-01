@@ -196,8 +196,8 @@ catalogs:
       specifier: 0.7.5
       version: 0.7.5
     '@r_masseater/msch':
-      specifier: 0.216.16
-      version: 0.216.16
+      specifier: 0.217.0
+      version: 0.217.0
     '@r_masseater/node-repo':
       specifier: 0.21.3
       version: 0.21.3
@@ -264,7 +264,7 @@ importers:
         version: 0.80.0
       '@r_masseater/msch':
         specifier: 'catalog:'
-        version: 0.216.16(93bbfde41900b55caa556e52918c8c28)
+        version: 0.217.0(93bbfde41900b55caa556e52918c8c28)
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.12
@@ -1952,15 +1952,15 @@ packages:
       '@anthropic-ai/claude-agent-sdk':
         optional: true
 
-  '@r_masseater/agent-md-rules@0.5.2':
-    resolution: {integrity: sha512-gk0t0zxYT43xjfbbpnEw4W2wxw+eGZoagrB2T7Qh/+k41SSpoEYHC7T+thCts70raEVKpC4ADzwaqmdN6YzNJA==}
+  '@r_masseater/agent-md-rules@0.5.3':
+    resolution: {integrity: sha512-ct1635hX2n+gYucUj0UEpHFXmb2Z51D1aCWUU5+K2BrDVW30GZIlzfUE9+KNs075vAXZcoVWiZcxqix0qadLpA==}
     engines: {node: '>=26.13.1'}
     hasBin: true
     peerDependencies:
       '@effect/platform-node-shared': ^4.2.0
       '@effect/sql-sqlite-node': '>=4.1.5'
       '@r_masseater/y8': ~0.37.1
-      '@r_masseater/y8-rules': ~0.8.3
+      '@r_masseater/y8-rules': ~0.8.4
       effect: ^4.2.0
     peerDependenciesMeta:
       '@r_masseater/y8':
@@ -2139,8 +2139,8 @@ packages:
       tsrs: '>=7.1.0-beta.tsrs7'
       vite-plus: '>=1.10.0'
 
-  '@r_masseater/msch@0.216.16':
-    resolution: {integrity: sha512-+01o4aQr5otSNXHrVaA3rdjvsGTbDbcPBYEx8thu1KQLUhpe5ja0oXitjhNdTQgy2Hcy1EECQhwOznfVSi6h2Q==}
+  '@r_masseater/msch@0.217.0':
+    resolution: {integrity: sha512-byWZr0thMDb5yd9jW1IkUZcQ2lu0+ryKK4oj/YAorXyx3Y2JUWbKcRy4t1vPHk276+NWdKNe93JGg/scyNeydw==}
     engines: {node: '>=26.13.1'}
     hasBin: true
     peerDependencies:
@@ -7841,7 +7841,7 @@ snapshots:
       - '@r_masseater/quinvaro'
       - string-width
 
-  '@r_masseater/agent-md-rules@0.5.2(a5a23bc36fa1706086fb77bae33a1551)':
+  '@r_masseater/agent-md-rules@0.5.3(a5a23bc36fa1706086fb77bae33a1551)':
     dependencies:
       '@effect/platform-node-shared': 4.2.3(effect@4.2.3(patch_hash=9112bdfaaefdd1a16fba31bb4ff72b89c7dec32a2b0bd44085bb3c9395ab66a1))
       '@effect/sql-sqlite-node': 4.2.2(effect@4.2.3(patch_hash=9112bdfaaefdd1a16fba31bb4ff72b89c7dec32a2b0bd44085bb3c9395ab66a1))
@@ -7984,7 +7984,7 @@ snapshots:
       tsrs: 7.1.0
       vite-plus: 1.12.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(jiti@2.7.0)(typescript@7.1.2)(yaml@2.9.1)
 
-  '@r_masseater/msch@0.216.16(93bbfde41900b55caa556e52918c8c28)':
+  '@r_masseater/msch@0.217.0(93bbfde41900b55caa556e52918c8c28)':
     dependencies:
       '@commitlint/config-conventional': 21.3.0
       '@effect/platform-node-shared': 4.2.3(effect@4.2.3(patch_hash=9112bdfaaefdd1a16fba31bb4ff72b89c7dec32a2b0bd44085bb3c9395ab66a1))
@@ -7999,7 +7999,7 @@ snapshots:
       '@pnpm/workspace.workspace-manifest-reader': 1100.3.4
       '@pnpm/workspace.workspace-manifest-writer': 1100.2.13
       '@r_masseater/agent-effect-plugins': 0.27.0(@effect/platform-node-shared@4.2.3(effect@4.2.3(patch_hash=9112bdfaaefdd1a16fba31bb4ff72b89c7dec32a2b0bd44085bb3c9395ab66a1)))(@effect/sql-sqlite-node@4.2.2(effect@4.2.3(patch_hash=9112bdfaaefdd1a16fba31bb4ff72b89c7dec32a2b0bd44085bb3c9395ab66a1)))(@r_masseater/quinvaro@0.5.5(@r_masseater/glossary@0.2.3)(effect@4.2.3(patch_hash=9112bdfaaefdd1a16fba31bb4ff72b89c7dec32a2b0bd44085bb3c9395ab66a1))(minimatch@11.0.31))(effect@4.2.3(patch_hash=9112bdfaaefdd1a16fba31bb4ff72b89c7dec32a2b0bd44085bb3c9395ab66a1))(string-width@9.0.0)
-      '@r_masseater/agent-md-rules': 0.5.2(a5a23bc36fa1706086fb77bae33a1551)
+      '@r_masseater/agent-md-rules': 0.5.3(a5a23bc36fa1706086fb77bae33a1551)
       '@r_masseater/fu4': 0.33.3(dda133c1630846db8edfc43e06b5323d)
       '@r_masseater/fu4-rules': 0.9.3(87a0e963e270ca7738907117ad92b68b)
       '@r_masseater/glossary': 0.2.3
