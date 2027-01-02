@@ -12,6 +12,7 @@
     "#package.json": "./package.json"
   },
   "dependencies": {
+    "@r_masseater/glossary": "catalog:",
     "@r_masseater/node-repo": "catalog:",
     "@r_masseater/workers-otel": "catalog:",
     "effect": "catalog:stack",
@@ -21,7 +22,6 @@
     "@alchemy.run/cloudflare": "catalog:stack",
     "@effect/platform-node": "catalog:",
     "@effect/vitest": "catalog:",
-    "@opentelemetry/api": "catalog:",
     "@r_masseater/cloudflare-site": "catalog:",
     "@r_masseater/plover": "catalog:",
     "@types/escape-html": "catalog:",
