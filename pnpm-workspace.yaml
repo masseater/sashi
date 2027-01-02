@@ -14,7 +14,7 @@ catalog:
   "@effect/platform-node": 4.2.3
   "@effect/vitest": 4.2.3
   "@r_masseater/cloudflare-site": 0.8.2
-  "@r_masseater/msch": 0.225.0
+  "@r_masseater/msch": 0.226.0
   "@r_masseater/node-repo": 0.21.4
   "@r_masseater/plover": 0.16.1
   "@r_masseater/workers-otel": 0.25.0
