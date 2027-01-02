@@ -1,3 +1,4 @@
+import { JSON_EXTENSION } from "@r_masseater/glossary";
 import type { PlatformError } from "effect";
 import {
   Array as Arr,
@@ -48,7 +49,7 @@ const readShelf: Effect.Effect<readonly Reference[], never, FileSystem.FileSyste
         Effect.when(fileSystem.exists(CONTENT_DIR)),
         Effect.map(Option.getOrElse((): readonly string[] => [])),
       );
-    const jsonNames = pipe(names, Arr.filter(Str.endsWith(".json")));
+    const jsonNames = pipe(names, Arr.filter(Str.endsWith(JSON_EXTENSION)));
     const files = yield* Effect.forEach(
       jsonNames,
       (name) =>
@@ -61,17 +62,16 @@ const readShelf: Effect.Effect<readonly Reference[], never, FileSystem.FileSyste
     return yield* referencesOf(Rec.fromEntries(files));
   }).pipe(Effect.orDie);
 
-const writePage = ({
+const writePage = Effect.fn(function* writePage({
   path: page,
   html,
-}: Page): Effect.Effect<void, PlatformError.PlatformError, FileSystem.FileSystem | Path.Path> =>
-  Effect.gen(function* writeOnePage() {
-    const fileSystem = yield* FileSystem.FileSystem;
-    const path = yield* Path.Path;
-    const directory = path.join(OUTDIR, SITE_DIR, page);
-    yield* fileSystem.makeDirectory(directory, { recursive: true });
-    yield* fileSystem.writeFileString(path.join(directory, INDEX), html);
-  });
+}: Page): Effect.fn.Return<void, PlatformError.PlatformError, FileSystem.FileSystem | Path.Path> {
+  const fileSystem = yield* FileSystem.FileSystem;
+  const path = yield* Path.Path;
+  const directory = path.join(OUTDIR, SITE_DIR, page);
+  yield* fileSystem.makeDirectory(directory, { recursive: true });
+  yield* fileSystem.writeFileString(path.join(directory, INDEX), html);
+});
 
 /** @hime5 sashi.write-site-command.program */
 const program = Effect.gen(function* writeSite() {

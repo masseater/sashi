@@ -10,14 +10,14 @@ fetchRetryMaxtimeout: 120000
 catalogMode: prefer
 
 catalog:
+  "@r_masseater/glossary": 0.3.1
   "@effect/platform-node": 4.2.3
   "@effect/vitest": 4.2.3
-  "@opentelemetry/api": 1.10.0
-  "@r_masseater/cloudflare-site": 0.7.5
-  "@r_masseater/msch": 0.217.0
-  "@r_masseater/node-repo": 0.21.3
-  "@r_masseater/plover": 0.12.4
-  "@r_masseater/workers-otel": 0.23.2
+  "@r_masseater/cloudflare-site": 0.8.2
+  "@r_masseater/msch": 0.225.0
+  "@r_masseater/node-repo": 0.21.4
+  "@r_masseater/plover": 0.16.1
+  "@r_masseater/workers-otel": 0.25.0
   "@types/escape-html": 1.0.4
   "@types/node": 26.6.12
   escape-html: 1.0.3
@@ -25,12 +25,12 @@ catalog:
 catalogs:
   stack:
     "@alchemy.run/cloudflare": 2.0.0-beta.88
-    "@effect/tsgo": 0.80.0
+    "@effect/tsgo": 0.81.1
     alchemy: 2.0.0-beta.88
     effect: 4.2.3
     fallow: 4.1.0
     fallow-type-aware: 4.1.0
-    tsrs: 7.1.0
+    tsrs: 7.1.2
     typescript: 7.1.2
     vite-plus: 1.12.0
 overrides:
@@ -57,8 +57,9 @@ permissions:
 audit:
   ignorePrune: true
 patchedDependencies:
-  "alchemy@2.0.0-beta.88": patches/alchemy@2.0.0-beta.88.patch # exit: npm:alchemy@>2.0.0-beta.88
-  "@alchemy.run/cloudflare@2.0.0-beta.88": patches/@alchemy.run__cloudflare@2.0.0-beta.88.patch # exit: npm:@alchemy.run/cloudflare@>2.0.0-beta.88
+  "@effect/tsgo@>=0.81.1 <1": patches/effect-tsgo.patch # exit: npm:@effect/tsgo@>0.81.1
+  "alchemy@>=2.0.0-beta.88 <3": patches/alchemy@2.0.0-beta.88.patch # exit: npm:alchemy@>2.0.0-beta.88
+  "@alchemy.run/cloudflare@>=2.0.0-beta.88 <3": patches/@alchemy.run__cloudflare@2.0.0-beta.88.patch # exit: npm:@alchemy.run/cloudflare@>2.0.0-beta.88
   "effect@^4.2.2": patches/effect.patch # exit: npm:effect@>=4.3.0
 minimumReleaseAgeExcludePrune: true
 minimumReleaseAgeExclude:
